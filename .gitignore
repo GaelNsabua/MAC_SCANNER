@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Local configuration
+.client-config.json
+.mac-config.json
+
+# Scanned data (Excel)
+*.xlsx
+~$*.xlsx
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS specific files
+.DS_Store
+Thumbs.db
